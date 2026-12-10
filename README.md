@@ -78,7 +78,7 @@ So the model is good at sizing **extreme** losses but **underestimated everyday 
 
 ## The live demo
 
-The [demo](https://love-reen.github.io/sp500-volatility-forecasting/demo/) runs the **exact models fitted in the notebook** in your browser. You can:
+The [demo](https://love-reen.github.io/sp500-volatility-forecasting/demo/) runs the **exact models fitted in the notebook** in your browser, loaded from `demo/model.json`. You can:
 - add days (a crash, a rally, calm days) and see tomorrow's expected move and Value at Risk update
 - compare EGARCH with GARCH
 - see the "bad news matters more" effect side by side
@@ -93,6 +93,7 @@ The days you add are hypothetical what-if scenarios, not real market data. Educa
 |---|---|
 | `SP500_Volatility_Forecasting.ipynb` | The full analysis: data, tests, models, forecasts and Value at Risk |
 | `demo/index.html` | The interactive what-if demo |
+| `demo/model.json` | The deployed model: the fitted MA(2), GARCH and EGARCH parameters the demo runs |
 | `images/` | Charts used in this README |
 
 ## For technical readers
